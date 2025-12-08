@@ -475,3 +475,27 @@ class="center">
 ## 星标历史
 
 [![Star History Chart](https://api.star-history.com/svg?repos=M-3LAB/awesome-industrial-anomaly-detection&type=Date)](https://star-history.com/#M-3LAB/awesome-industrial-anomaly-detection&Date)
+
+---
+
+**译者注：** 本中文版翻译涵盖了最重要的章节，包括：
+- 所有最新研究（2025-2026年的会议）
+- SOTA方法与代码
+- 推荐基准
+- MLLM相关研究
+- SAM相关研究
+- 主要数据集
+- 引用格式
+
+完整的论文列表详细条目（第2.2.2节至第3.8节）可参考[英文原版README](./README.md)。
+
+**Translator's Note:** This Chinese translation covers the most important sections, including:
+- All recent research (2025-2026 conferences)
+- SOTA methods with code
+- Recommended benchmarks
+- MLLM-related research
+- SAM-related research
+- Major datasets
+- Citation format
+
+For complete detailed paper list entries (Sections 2.2.2 to 3.8), please refer to the [original English README](./README.md).
