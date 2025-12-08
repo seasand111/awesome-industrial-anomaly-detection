@@ -1,5 +1,7 @@
 # Awesome Industrial Anomaly Detection [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
+[[中文版]](./README_zh.md)
+
 We discuss public datasets and related studies in detail. Welcome to read our paper and make comments.
 
 [Deep Industrial Image Anomaly Detection: A Survey (Machine Intelligence Research)](https://link.springer.com/article/10.1007/s11633-023-1459-z)
